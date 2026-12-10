@@ -1,8 +1,18 @@
 # ⚡ CRYZIZZ AI — Living Neural Desktop Companion
 
-\<p align="center">   \<strong>Your Intelligent Cyber-Holographic PC Companion\</strong>\<br>   \<em>Founded & Crafted by Cryzer\</em> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI-Gemini%20%7C%20GPT%20%7C%20Claude-00D4FF?style=for-the-badge](https://img.shields.io/badge/AI-Gemini%20%7C%20GPT%20%7C%20Claude-00D4FF?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Interface-3D%20Holographic-00FFFF?style=for-the-badge](https://img.shields.io/badge/Interface-3D%20Holographic-00FFFF?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/License-Commercial-8A2BE2?style=for-the-badge](https://img.shields.io/badge/License-Commercial-8A2BE2?style=for-the-badge)" /> \</p>
+<p align="center">
+  <strong>Your Intelligent Cyber-Holographic PC Companion</strong>
+  <br>
+  <em>Founded &amp; Crafted by Cryzer</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/AI-Gemini%20%7C%20GPT%20%7C%20Claude-00D4FF?style=for-the-badge" alt="AI Providers">
+  <img src="https://img.shields.io/badge/Interface-3D%20Holographic-00FFFF?style=for-the-badge" alt="3D Holographic">
+  <img src="https://img.shields.io/badge/License-Commercial-8A2BE2?style=for-the-badge" alt="Commercial License">
+</p>
 
 ---
 
